@@ -88,4 +88,4 @@ The first milestone is **Sprint 0: repository, local environment, database, iden
 
 ## License
 
-The repository is currently private. See [LICENSE](LICENSE) for the current usage terms.
+The repository is currently private. No open-source license is granted at this stage; repository access is private and controlled by the owner.
